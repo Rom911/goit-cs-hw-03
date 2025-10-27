@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# VSCode
+.vscode/
+
+# Docker / DB volumes
+pgdata_*/
+mongo_data/
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+EOF
